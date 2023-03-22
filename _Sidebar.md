@@ -1,0 +1,1 @@
+Tu możesz pisać co zrobiłeś z tymi kodami
